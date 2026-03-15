@@ -1,0 +1,18 @@
+streamlit>=1.32.0
+
+# LangChain 依赖（版本锁定，避免"在我电脑上能跑"）
+langchain-classic==1.0.0
+langchain-core>=1,<2
+langchain-community>=0.3,<0.4
+langchain-text-splitters>=1,<2
+langsmith>=0.1.17,<1
+
+# 通义千问（DashScope）SDK
+dashscope
+
+# 可选：从 .env 加载环境变量
+python-dotenv>=1.0.0
+
+# 可选：Redis / MySQL（进阶会话存储与结构化存储）
+redis
+pymysql
